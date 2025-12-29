@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Player</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    }
+
+    .player-container {
+        width: 360px;
+        background: #ffffff;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Header */
+    .player-header {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        padding: 18px;
+        text-align: center;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    /* Now Playing Section */
+    .now-playing {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .song-title {
+        font-size: 22px;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 6px;
+    }
+
+    .song-artist {
+        font-size: 14px;
+        color: #777;
+        margin-bottom: 20px;
+    }
+
+    /* Audio Player */
+    audio {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    audio::-webkit-media-controls-panel {
+        background-color: #f1f1f1;
+    }
+
+    audio::-webkit-media-controls-play-button,
+    audio::-webkit-media-controls-current-time-display,
+    audio::-webkit-media-controls-time-remaining-display {
+        filter: contrast(1.5);
+    }
+
+    /* Footer */
+    .player-footer {
+        background: #f7f7f7;
+        padding: 12px;
+        text-align: center;
+        font-size: 13px;
+        color: #555;
+        border-top: 1px solid #e0e0e0;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="player-container">
+
+    <div class="player-header">
+        MUSIC PLAYER
+    </div>
+
+    <div class="now-playing">
+        <div class="song-title">Peaceful Nights</div>
+        <div class="song-artist">Instrumental Beats</div>
+
+        <audio controls>
+            <source src="song.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <div class="player-footer">
+        Now Playing • Enjoy the Music 🎧
+    </div>
+
+</div>
+
+</body>
+</html>
